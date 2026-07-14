@@ -1,7 +1,5 @@
 # LFX v2 Helm charts
 
-This repository contains Helm charts for deploying the LFX v2 platform on Kubernetes.
-
 ## Repository structure
 
 ```text
